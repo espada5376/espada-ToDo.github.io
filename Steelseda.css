@@ -1,0 +1,112 @@
+html, body{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: antiquewhite;
+}
+.todolist{
+    width: 80%;
+    height: 70%;
+    box-shadow: 2px 3px 5px 3px gold;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    transition: 0.3s ease;
+}
+.todolist:hover{
+    transform: scale(1.08);
+}
+.ajout{
+    width: 30%;
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.ajout:hover{
+    border-radius: 10px;
+}
+.ajout input{
+    border-radius: 10px;
+   width: 97%;
+   font-weight: bold;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.ajout button{
+    border-radius: 10px;
+    width: 100%;
+    background-color: antiquewhite;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: 0.5s ease;
+}
+.ajout button:hover{
+    cursor: pointer;
+    background-color: gold;
+}
+.liste div{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 90%;
+    height: 15%;
+    position: relative;
+}
+.liste div p{
+    width: 80%;
+    height: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border-radius: 10px;
+    color: black;
+    font-weight: bold;
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+.liste div::after{
+    content: '';
+    position: absolute;
+    width: 100%;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    background-color: black;
+    transition: 0.3s ease-in-out;
+    box-shadow: 2px 2px 2px 4px gold;
+    border-radius: 5px;
+}
+
+.liste div button{
+    width: 15%;
+    height: 40px;
+    border-radius: 10px;
+     background-color: gold;
+     font-weight: bold;
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.liste div button:hover{
+    cursor: pointer;
+}
+.liste{
+    width: 65%;
+    height: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    box-shadow: 2px 3px 5px 3px gold;
+}
